@@ -1,0 +1,4 @@
+body { font-family: Arial; max-width: 500px; margin: 0 auto; padding: 20px; }
+.container { background: #f9f9f9; padding: 20px; border-radius: 10px; }
+.hidden { display: none; }
+button { background: #3b82f6; color: white; border: none; padding: 10px; cursor: pointer; }
